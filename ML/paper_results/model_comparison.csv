@@ -1,0 +1,5 @@
+Model,MAE (m),RMSE (m),R²,MAPE (%)
+Linear Regression,0.0537,0.084,0.9987,0.01
+Decision Tree,0.1324,0.2386,0.9893,0.03
+Random Forest,0.0743,0.1124,0.9976,0.02
+XGBoost,0.087,0.1355,0.9965,0.02
